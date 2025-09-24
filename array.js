@@ -37,7 +37,7 @@ console.log(colores);
 
 // IMPORTAAANTEE METODO  forEach, ESTE METODO NOS PERMITE EJECUTAR UNA FUNCION POR CADA UNO DE LOS ELEMENTOS QUE TENGA EL ARRAY
 // esta es una funcion anonima
-colores.forEach(function (el,index) {
+ colores.forEach(function (el,index) {     // item, el ,elemento es lo mismo
     console.log(`<li id= "${index}">${el}</li>`);
 });  // REALIZA LA ACCION ESPECIFICADA PARA CADA ELEMENTO DEL ARRAY DENTRO DE ( ) DE LA FUNCTION VAN OTROS PARENTESIS Y LAS LLAVES POR SER FUNCION, en los parentesis de la
 // van los PARAMETROS que queramos agregar en este caso tambien agregamos un indfex para que los li tengan una referencia ahi agregamos el parametri index para que
