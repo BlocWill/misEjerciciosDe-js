@@ -26,6 +26,6 @@ try {
     console.log(numero * numero);
     
 } catch (error) {
-    console.log(`Se produjo el siguiente error: ${error}`);
+    console.log(`Se produjo el siguiente error: ${error}`); 
     
 };
